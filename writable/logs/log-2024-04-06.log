@@ -1,0 +1,9 @@
+CRITICAL - 2024-04-06 02:43:12 --> ErrorException: count(): Parameter must be an array or an object that implements Countable
+in APPPATH\Controllers\LdapController.php on line 47.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'C:\\xampp_php74\\htdocs\\desarrollo-curricular\\app\\Controllers\\LdapController.php', 47, [...])
+ 2 APPPATH\Controllers\LdapController.php(47): count(null)
+ 3 APPPATH\Controllers\LdapController.php(17): App\Controllers\LdapController->validaLoginNormal('adada', 'dasdassad')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\LdapController->login()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LdapController))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

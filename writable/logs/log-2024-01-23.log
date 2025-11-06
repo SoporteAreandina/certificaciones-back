@@ -1,0 +1,166 @@
+CRITICAL - 2024-01-23 00:40:43 --> TypeError: Return value of CodeIgniter\BaseModel::transformDataToArray() must be of the type array, string returned
+in SYSTEMPATH\BaseModel.php on line 1804.
+ 1 SYSTEMPATH\BaseModel.php(768): CodeIgniter\BaseModel->transformDataToArray('php://input', 'insert')
+ 2 SYSTEMPATH\Model.php(744): CodeIgniter\BaseModel->insert('php://input', true)
+ 3 APPPATH\Controllers\ProgramasController.php(39): CodeIgniter\Model->insert('php://input')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->create()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-23 00:43:14 --> TypeError: Return value of CodeIgniter\BaseModel::transformDataToArray() must be of the type array, string returned
+in SYSTEMPATH\BaseModel.php on line 1804.
+ 1 SYSTEMPATH\BaseModel.php(768): CodeIgniter\BaseModel->transformDataToArray('php://input', 'insert')
+ 2 SYSTEMPATH\Model.php(744): CodeIgniter\BaseModel->insert('php://input', true)
+ 3 APPPATH\Controllers\ProgramasController.php(41): CodeIgniter\Model->insert('php://input')
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->create()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-01-23 03:32:48 --> Error connecting to the database: mysqli_sql_exception: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+ in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:185
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(185): mysqli->real_connect('192.168.10.142', 'root', 'And1n42018', 'db_desarrollo_c...', 3306, '', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\ProgramasController.php(15): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\ProgramasController->index()
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+ in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\ProgramasController.php(15): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\ProgramasController->index()
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-01-23 03:32:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbin_programas`
+WHERE `tbin_programas`.`deleted_at` IS NULL', [], false)
+ 3 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\ProgramasController.php(15): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-23 14:24:45 --> Error: Class 'App\Models\TipoProgramaModel' not found
+in APPPATH\Controllers\ProgramasController.php on line 75.
+ 1 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->getTiposPrograma()
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-01-23 18:24:18 --> mysqli_sql_exception: Unknown column 'tbsg_role.role_name' in 'field list' in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `tbin_en...', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tbin_en...')
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tbin_en...')
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `tbin_en...', Array, false)
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\EnrollmentController.php(80): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\EnrollmentController->getByProgramId('2')
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EnrollmentController))
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2024-01-23 18:24:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tbsg_role.role_name' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 647.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `tbin_enrollment`.*, `tbin_programas`.`name_programa`, `tbsg_role`.`role_name`, `tbin_user`.`username`
+FROM `tbin_enrollment`
+JOIN `tbin_programas` ON `tbin_programas`.`id` = `tbin_enrollment`.`id_programa`
+JOIN `tbsg_role` ON `tbsg_role`.`id` = `tbin_enrollment`.`id_role_user`
+JOIN `tbin_user` ON `tbin_user`.`id` = `tbin_enrollment`.`id_user`
+WHERE `id_programa` = :id_programa:
+AND `tbin_enrollment`.`deleted_at` IS NULL', [...], false)
+ 2 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\EnrollmentController.php(80): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\EnrollmentController->getByProgramId('2')
+ 6 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EnrollmentController))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-23 18:24:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tbsg_role.role_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 311.
+ 1 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tbin_enrollment`.*, `tbin_programas`.`name_programa`, `tbsg_role`.`role_name`, `tbin_user`.`username`
+FROM `tbin_enrollment`
+JOIN `tbin_programas` ON `tbin_programas`.`id` = `tbin_enrollment`.`id_programa`
+JOIN `tbsg_role` ON `tbsg_role`.`id` = `tbin_enrollment`.`id_role_user`
+JOIN `tbin_user` ON `tbin_user`.`id` = `tbin_enrollment`.`id_user`
+WHERE `id_programa` = \'2\'
+AND `tbin_enrollment`.`deleted_at` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tbin_enrollment`.*, `tbin_programas`.`name_programa`, `tbsg_role`.`role_name`, `tbin_user`.`username`
+FROM `tbin_enrollment`
+JOIN `tbin_programas` ON `tbin_programas`.`id` = `tbin_enrollment`.`id_programa`
+JOIN `tbsg_role` ON `tbsg_role`.`id` = `tbin_enrollment`.`id_role_user`
+JOIN `tbin_user` ON `tbin_user`.`id` = `tbin_enrollment`.`id_user`
+WHERE `id_programa` = \'2\'
+AND `tbin_enrollment`.`deleted_at` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `tbin_enrollment`.*, `tbin_programas`.`name_programa`, `tbsg_role`.`role_name`, `tbin_user`.`username`
+FROM `tbin_enrollment`
+JOIN `tbin_programas` ON `tbin_programas`.`id` = `tbin_enrollment`.`id_programa`
+JOIN `tbsg_role` ON `tbsg_role`.`id` = `tbin_enrollment`.`id_role_user`
+JOIN `tbin_user` ON `tbin_user`.`id` = `tbin_enrollment`.`id_user`
+WHERE `id_programa` = :id_programa:
+AND `tbin_enrollment`.`deleted_at` IS NULL', [...], false)
+ 4 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\EnrollmentController.php(80): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\EnrollmentController->getByProgramId('2')
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EnrollmentController))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-23 18:24:18 --> [Caused by] mysqli_sql_exception: Unknown column 'tbsg_role.role_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 306.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `tbin_enrollment`.*, `tbin_programas`.`name_programa`, `tbsg_role`.`role_name`, `tbin_user`.`username`
+FROM `tbin_enrollment`
+JOIN `tbin_programas` ON `tbin_programas`.`id` = `tbin_enrollment`.`id_programa`
+JOIN `tbsg_role` ON `tbsg_role`.`id` = `tbin_enrollment`.`id_role_user`
+JOIN `tbin_user` ON `tbin_user`.`id` = `tbin_enrollment`.`id_user`
+WHERE `id_programa` = \'2\'
+AND `tbin_enrollment`.`deleted_at` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tbin_enrollment`.*, `tbin_programas`.`name_programa`, `tbsg_role`.`role_name`, `tbin_user`.`username`
+FROM `tbin_enrollment`
+JOIN `tbin_programas` ON `tbin_programas`.`id` = `tbin_enrollment`.`id_programa`
+JOIN `tbsg_role` ON `tbsg_role`.`id` = `tbin_enrollment`.`id_role_user`
+JOIN `tbin_user` ON `tbin_user`.`id` = `tbin_enrollment`.`id_user`
+WHERE `id_programa` = \'2\'
+AND `tbin_enrollment`.`deleted_at` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tbin_enrollment`.*, `tbin_programas`.`name_programa`, `tbsg_role`.`role_name`, `tbin_user`.`username`
+FROM `tbin_enrollment`
+JOIN `tbin_programas` ON `tbin_programas`.`id` = `tbin_enrollment`.`id_programa`
+JOIN `tbsg_role` ON `tbsg_role`.`id` = `tbin_enrollment`.`id_role_user`
+JOIN `tbin_user` ON `tbin_user`.`id` = `tbin_enrollment`.`id_user`
+WHERE `id_programa` = \'2\'
+AND `tbin_enrollment`.`deleted_at` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `tbin_enrollment`.*, `tbin_programas`.`name_programa`, `tbsg_role`.`role_name`, `tbin_user`.`username`
+FROM `tbin_enrollment`
+JOIN `tbin_programas` ON `tbin_programas`.`id` = `tbin_enrollment`.`id_programa`
+JOIN `tbsg_role` ON `tbsg_role`.`id` = `tbin_enrollment`.`id_role_user`
+JOIN `tbin_user` ON `tbin_user`.`id` = `tbin_enrollment`.`id_user`
+WHERE `id_programa` = :id_programa:
+AND `tbin_enrollment`.`deleted_at` IS NULL', [...], false)
+ 5 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\EnrollmentController.php(80): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\EnrollmentController->getByProgramId('2')
+ 9 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EnrollmentController))
+10 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,6 @@
+CRITICAL - 2024-03-29 07:56:33 --> ArgumentCountError: Too few arguments to function App\Controllers\E5Controller::getResultadosE5(), 0 passed in C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php on line 941 and exactly 1 expected
+in APPPATH\Controllers\E5Controller.php on line 85.
+ 1 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\E5Controller->getResultadosE5()
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\E5Controller))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

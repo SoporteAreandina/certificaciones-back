@@ -1,0 +1,286 @@
+ERROR - 2024-04-19 02:08:58 --> mysqli_sql_exception: Column 'id_programa' in where clause is ambiguous in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `m`.*, `...', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `m`.*, `...')
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `m`.*, `...')
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `...', Array, false)
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\app\Models\MessageModel.php(45): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\MessageController.php(88): App\Models\MessageModel->getMensajesNombreUser(Array)
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+#10 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-04-19 02:08:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_programa' in where clause is ambiguous
+in SYSTEMPATH\Database\BaseConnection.php on line 647.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `tbin_messages` as `m`)
+JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `id_programa` = :id_programa:
+AND `id_etapa` = :id_etapa:
+AND `tbin_messages`.`deleted_at` IS NULL', [...], false)
+ 2 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\MessageModel.php(45): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\MessageController.php(88): App\Models\MessageModel->getMensajesNombreUser([...])
+ 6 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-19 02:08:59 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_programa' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 311.
+ 1 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `tbin_messages` as `m`)
+JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `id_programa` = \'24\'
+AND `id_etapa` = \'1\'
+AND `tbin_messages`.`deleted_at` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `tbin_messages` as `m`)
+JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `id_programa` = \'24\'
+AND `id_etapa` = \'1\'
+AND `tbin_messages`.`deleted_at` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `tbin_messages` as `m`)
+JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `id_programa` = :id_programa:
+AND `id_etapa` = :id_etapa:
+AND `tbin_messages`.`deleted_at` IS NULL', [...], false)
+ 4 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\MessageModel.php(45): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\MessageController.php(88): App\Models\MessageModel->getMensajesNombreUser([...])
+ 8 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+ 9 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+10 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-19 02:08:59 --> [Caused by] mysqli_sql_exception: Column 'id_programa' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 306.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `tbin_messages` as `m`)
+JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `id_programa` = \'24\'
+AND `id_etapa` = \'1\'
+AND `tbin_messages`.`deleted_at` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `tbin_messages` as `m`)
+JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `id_programa` = \'24\'
+AND `id_etapa` = \'1\'
+AND `tbin_messages`.`deleted_at` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `tbin_messages` as `m`)
+JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `id_programa` = \'24\'
+AND `id_etapa` = \'1\'
+AND `tbin_messages`.`deleted_at` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `tbin_messages` as `m`)
+JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `id_programa` = :id_programa:
+AND `id_etapa` = :id_etapa:
+AND `tbin_messages`.`deleted_at` IS NULL', [...], false)
+ 5 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\MessageModel.php(45): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\MessageController.php(88): App\Models\MessageModel->getMensajesNombreUser([...])
+ 9 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+10 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+11 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-19 02:54:13 --> CodeIgniter\HTTP\Exceptions\HTTPException: Failed to parse JSON string. Error: Syntax error
+in SYSTEMPATH\HTTP\IncomingRequest.php on line 588.
+ 1 SYSTEMPATH\HTTP\IncomingRequest.php(588): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidJSON('Syntax error')
+ 2 APPPATH\Controllers\MessageController.php(34): CodeIgniter\HTTP\IncomingRequest->getJSON(true)
+ 3 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->create()
+ 4 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+ 5 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-19 02:55:42 --> CodeIgniter\HTTP\Exceptions\HTTPException: Failed to parse JSON string. Error: Syntax error
+in SYSTEMPATH\HTTP\IncomingRequest.php on line 588.
+ 1 SYSTEMPATH\HTTP\IncomingRequest.php(588): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidJSON('Syntax error')
+ 2 APPPATH\Controllers\MessageController.php(34): CodeIgniter\HTTP\IncomingRequest->getJSON(true)
+ 3 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->create()
+ 4 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+ 5 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-19 03:09:48 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Result::getLastQuery()
+in APPPATH\Models\MessageModel.php on line 45.
+ 1 APPPATH\Controllers\MessageController.php(89): App\Models\MessageModel->getMensajesNombreUser([...])
+ 2 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+ 3 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+ 4 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-04-19 03:12:46 --> mysqli_sql_exception: Table 'db_desarrollo_curricular.as' doesn't exist in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `m`.*, `...', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `m`.*, `...')
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `m`.*, `...')
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `...', Array, false)
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(872): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\app\Models\MessageModel.php(44): CodeIgniter\Model->__call('get', Array)
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\MessageController.php(89): App\Models\MessageModel->getMensajesNombreUser(Array)
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2024-04-19 03:12:46 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_desarrollo_curricular.as' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 647.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `as` `m`)
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = :m.id_programa:
+AND `m`.`id_etapa` = :m.id_etapa:', [...], false)
+ 2 SYSTEMPATH\Model.php(872): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\MessageModel.php(44): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\MessageController.php(89): App\Models\MessageModel->getMensajesNombreUser([...])
+ 5 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+ 6 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-19 03:12:46 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_desarrollo_curricular.as' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 311.
+ 1 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `as` `m`)
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = \'24\'
+AND `m`.`id_etapa` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `as` `m`)
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = \'24\'
+AND `m`.`id_etapa` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `as` `m`)
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = :m.id_programa:
+AND `m`.`id_etapa` = :m.id_etapa:', [...], false)
+ 4 SYSTEMPATH\Model.php(872): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Models\MessageModel.php(44): CodeIgniter\Model->__call('get', [])
+ 6 APPPATH\Controllers\MessageController.php(89): App\Models\MessageModel->getMensajesNombreUser([...])
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-19 03:12:46 --> [Caused by] mysqli_sql_exception: Table 'db_desarrollo_curricular.as' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 306.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `as` `m`)
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = \'24\'
+AND `m`.`id_etapa` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `as` `m`)
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = \'24\'
+AND `m`.`id_etapa` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `as` `m`)
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = \'24\'
+AND `m`.`id_etapa` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `u`.`nombres`
+FROM (`tbin_messages`, `as` `m`)
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = :m.id_programa:
+AND `m`.`id_etapa` = :m.id_etapa:', [...], false)
+ 5 SYSTEMPATH\Model.php(872): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Models\MessageModel.php(44): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Controllers\MessageController.php(89): App\Models\MessageModel->getMensajesNombreUser([...])
+ 8 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+ 9 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+10 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-04-19 03:14:41 --> mysqli_sql_exception: Unknown table 'db_desarrollo_curricular.m' in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `m`.*, `...', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `m`.*, `...')
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `m`.*, `...')
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `...', Array, false)
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(872): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\app\Models\MessageModel.php(43): CodeIgniter\Model->__call('get', Array)
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\MessageController.php(89): App\Models\MessageModel->getMensajesNombreUser(Array)
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2024-04-19 03:14:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown table 'db_desarrollo_curricular.m'
+in SYSTEMPATH\Database\BaseConnection.php on line 647.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `u`.`nombres`
+FROM `tbin_messages`
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = :m.id_programa:
+AND `m`.`id_etapa` = :m.id_etapa:', [...], false)
+ 2 SYSTEMPATH\Model.php(872): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\MessageModel.php(43): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\MessageController.php(89): App\Models\MessageModel->getMensajesNombreUser([...])
+ 5 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+ 6 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-19 03:14:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown table 'db_desarrollo_curricular.m'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 311.
+ 1 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `m`.*, `u`.`nombres`
+FROM `tbin_messages`
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = \'24\'
+AND `m`.`id_etapa` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `m`.*, `u`.`nombres`
+FROM `tbin_messages`
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = \'24\'
+AND `m`.`id_etapa` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `u`.`nombres`
+FROM `tbin_messages`
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = :m.id_programa:
+AND `m`.`id_etapa` = :m.id_etapa:', [...], false)
+ 4 SYSTEMPATH\Model.php(872): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Models\MessageModel.php(43): CodeIgniter\Model->__call('get', [])
+ 6 APPPATH\Controllers\MessageController.php(89): App\Models\MessageModel->getMensajesNombreUser([...])
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-19 03:14:41 --> [Caused by] mysqli_sql_exception: Unknown table 'db_desarrollo_curricular.m'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 306.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `m`.*, `u`.`nombres`
+FROM `tbin_messages`
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = \'24\'
+AND `m`.`id_etapa` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `m`.*, `u`.`nombres`
+FROM `tbin_messages`
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = \'24\'
+AND `m`.`id_etapa` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `m`.*, `u`.`nombres`
+FROM `tbin_messages`
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = \'24\'
+AND `m`.`id_etapa` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `u`.`nombres`
+FROM `tbin_messages`
+LEFT JOIN `tbin_user` as `u` ON `m`.`id_user` = `u`.`id`
+WHERE `m`.`id_programa` = :m.id_programa:
+AND `m`.`id_etapa` = :m.id_etapa:', [...], false)
+ 5 SYSTEMPATH\Model.php(872): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Models\MessageModel.php(43): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Controllers\MessageController.php(89): App\Models\MessageModel->getMensajesNombreUser([...])
+ 8 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+ 9 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+10 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-19 03:29:21 --> BadMethodCallException: Call to undefined method App\Models\MessageModel::as
+in SYSTEMPATH\Model.php on line 874.
+ 1 APPPATH\Models\MessageModel.php(42): CodeIgniter\Model->__call('as', [...])
+ 2 APPPATH\Controllers\MessageController.php(89): App\Models\MessageModel->getMensajesNombreUser([...])
+ 3 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\MessageController->getByEtapaId('24', '1')
+ 4 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MessageController))
+ 5 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

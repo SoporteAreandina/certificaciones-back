@@ -1,0 +1,235 @@
+ERROR - 2024-05-08 03:07:56 --> Error connecting to the database: mysqli_sql_exception: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+ in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:185
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(185): mysqli->real_connect('192.168.10.142', 'root', 'And1n42018', 'db_desarrollo_c...', 3306, '', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\T2Controller.php(14): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\T2Controller->index()
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+ in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\T2Controller.php(14): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\T2Controller->index()
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-05-08 03:07:56 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbin_form_t2`', [], false)
+ 3 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\T2Controller.php(14): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\T2Controller->index()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-05-08 03:08:21 --> Error connecting to the database: mysqli_sql_exception: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+ in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:185
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(185): mysqli->real_connect('192.168.10.142', 'root', 'And1n42018', 'db_desarrollo_c...', 3306, '', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\T2Controller.php(72): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\T2Controller->getByProgramId('24')
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+ in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\T2Controller.php(72): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\T2Controller->getByProgramId('24')
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-05-08 03:08:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbin_form_t2`
+WHERE `id_programa` = :id_programa:', [...], false)
+ 3 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\T2Controller.php(72): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\T2Controller->getByProgramId('24')
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-05-08 03:15:39 --> mysqli_sql_exception: Column 'id_programa' in where clause is ambiguous in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\T2Controller.php(73): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\T2Controller->getByProgramId('24')
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2024-05-08 03:15:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_programa' in where clause is ambiguous
+in SYSTEMPATH\Database\BaseConnection.php on line 647.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbin_form_t2`
+JOIN `tbin_form_p4` as `p4` ON `tbin_form_t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `id_programa` = :id_programa:', [...], false)
+ 2 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\T2Controller.php(73): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\T2Controller->getByProgramId('24')
+ 6 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-08 03:15:39 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_programa' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 311.
+ 1 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tbin_form_t2`
+JOIN `tbin_form_p4` as `p4` ON `tbin_form_t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `id_programa` = \'24\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tbin_form_t2`
+JOIN `tbin_form_p4` as `p4` ON `tbin_form_t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `id_programa` = \'24\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbin_form_t2`
+JOIN `tbin_form_p4` as `p4` ON `tbin_form_t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `id_programa` = :id_programa:', [...], false)
+ 4 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\T2Controller.php(73): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\T2Controller->getByProgramId('24')
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-08 03:15:39 --> [Caused by] mysqli_sql_exception: Column 'id_programa' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 306.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *
+FROM `tbin_form_t2`
+JOIN `tbin_form_p4` as `p4` ON `tbin_form_t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `id_programa` = \'24\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tbin_form_t2`
+JOIN `tbin_form_p4` as `p4` ON `tbin_form_t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `id_programa` = \'24\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tbin_form_t2`
+JOIN `tbin_form_p4` as `p4` ON `tbin_form_t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `id_programa` = \'24\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbin_form_t2`
+JOIN `tbin_form_p4` as `p4` ON `tbin_form_t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `id_programa` = :id_programa:', [...], false)
+ 5 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\T2Controller.php(73): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\T2Controller->getByProgramId('24')
+ 9 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+10 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-05-08 03:33:54 --> mysqli_sql_exception: Unknown column 'nivel_formativo' in 'field list' in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `t2`.`id...', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `t2`.`id...')
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `t2`.`id...')
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `t2`.`id...', Array, false)
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\T2Controller.php(77): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\T2Controller->getByProgramId('24')
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-05-08 03:33:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nivel_formativo' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 647.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `t2`.`id`, `asignatura`, `cre`, `tipologia`, `periodo_academico`, `id_plan_estudios`, `id_resultado_aprendizaje`, `nivel_formativo`
+FROM `tbin_form_t2` as `t2`
+JOIN `tbin_form_p4` as `p4` ON `t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `t2`.`id_programa` = :t2.id_programa:
+AND `t2`.`deleted_at` IS NULL', [...], false)
+ 2 APPPATH\Controllers\T2Controller.php(77): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\T2Controller->getByProgramId('24')
+ 4 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+ 5 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-08 03:33:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nivel_formativo' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 311.
+ 1 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `t2`.`id`, `asignatura`, `cre`, `tipologia`, `periodo_academico`, `id_plan_estudios`, `id_resultado_aprendizaje`, `nivel_formativo`
+FROM `tbin_form_t2` as `t2`
+JOIN `tbin_form_p4` as `p4` ON `t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `t2`.`id_programa` = \'24\'
+AND `t2`.`deleted_at` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `t2`.`id`, `asignatura`, `cre`, `tipologia`, `periodo_academico`, `id_plan_estudios`, `id_resultado_aprendizaje`, `nivel_formativo`
+FROM `tbin_form_t2` as `t2`
+JOIN `tbin_form_p4` as `p4` ON `t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `t2`.`id_programa` = \'24\'
+AND `t2`.`deleted_at` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `t2`.`id`, `asignatura`, `cre`, `tipologia`, `periodo_academico`, `id_plan_estudios`, `id_resultado_aprendizaje`, `nivel_formativo`
+FROM `tbin_form_t2` as `t2`
+JOIN `tbin_form_p4` as `p4` ON `t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `t2`.`id_programa` = :t2.id_programa:
+AND `t2`.`deleted_at` IS NULL', [...], false)
+ 4 APPPATH\Controllers\T2Controller.php(77): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\T2Controller->getByProgramId('24')
+ 6 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-08 03:33:54 --> [Caused by] mysqli_sql_exception: Unknown column 'nivel_formativo' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 306.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `t2`.`id`, `asignatura`, `cre`, `tipologia`, `periodo_academico`, `id_plan_estudios`, `id_resultado_aprendizaje`, `nivel_formativo`
+FROM `tbin_form_t2` as `t2`
+JOIN `tbin_form_p4` as `p4` ON `t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `t2`.`id_programa` = \'24\'
+AND `t2`.`deleted_at` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `t2`.`id`, `asignatura`, `cre`, `tipologia`, `periodo_academico`, `id_plan_estudios`, `id_resultado_aprendizaje`, `nivel_formativo`
+FROM `tbin_form_t2` as `t2`
+JOIN `tbin_form_p4` as `p4` ON `t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `t2`.`id_programa` = \'24\'
+AND `t2`.`deleted_at` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `t2`.`id`, `asignatura`, `cre`, `tipologia`, `periodo_academico`, `id_plan_estudios`, `id_resultado_aprendizaje`, `nivel_formativo`
+FROM `tbin_form_t2` as `t2`
+JOIN `tbin_form_p4` as `p4` ON `t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `t2`.`id_programa` = \'24\'
+AND `t2`.`deleted_at` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT `t2`.`id`, `asignatura`, `cre`, `tipologia`, `periodo_academico`, `id_plan_estudios`, `id_resultado_aprendizaje`, `nivel_formativo`
+FROM `tbin_form_t2` as `t2`
+JOIN `tbin_form_p4` as `p4` ON `t2`.`id_plan_estudios`=`p4`.`id`
+WHERE `t2`.`id_programa` = :t2.id_programa:
+AND `t2`.`deleted_at` IS NULL', [...], false)
+ 5 APPPATH\Controllers\T2Controller.php(77): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\T2Controller->getByProgramId('24')
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\T2Controller))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,44 @@
+ERROR - 2024-04-29 13:03:45 --> Error connecting to the database: mysqli_sql_exception: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+ in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:185
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(185): mysqli->real_connect('192.168.10.142', 'root', 'And1n42018', 'db_desarrollo_c...', 3306, '', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\VerbosController.php(14): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\VerbosController->index()
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\VerbosController))
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+ in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\VerbosController.php(14): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\VerbosController->index()
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\VerbosController))
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-04-29 13:03:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1613): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbdir_verbos`', [], false)
+ 3 SYSTEMPATH\Model.php(242): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(638): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\VerbosController.php(14): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\VerbosController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\VerbosController))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

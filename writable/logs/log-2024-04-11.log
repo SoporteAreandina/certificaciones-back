@@ -1,0 +1,69 @@
+ERROR - 2024-04-11 01:44:42 --> mysqli_sql_exception: Duplicate entry '11223344' for key 'username' in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseBuilder.php(2302): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(326): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\system\BaseModel.php(802): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\system\Model.php(744): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\UserController.php(64): CodeIgniter\Model->insert(Array)
+#8 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\UserController->registerUser()
+#9 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+#10 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-04-11 01:44:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '11223344' for key 'username'
+in SYSTEMPATH\Database\BaseConnection.php on line 647.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2302): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbin_user` (`username`, `password`, `nombres`, `apellidos`, `authentication`, `created_at`, `updated_at`) VALUES (:username:, :password:, :nombres:, :apellidos:, :authentication:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(326): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(802): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(744): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\UserController.php(64): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\UserController->registerUser()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-11 01:44:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '11223344' for key 'username'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 311.
+ 1 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbin_user` (`username`, `password`, `nombres`, `apellidos`, `authentication`, `created_at`, `updated_at`) VALUES (\'11223344\', \'$2y$10$WP/FD07F7hcXCXE3IrtWVeggqI0vKn0fHjeKdU6MHdM.cQuKqrorC\', \'poto\', \'peres\', \'manual\', \'2024-04-11 01:44:42\', \'2024-04-11 01:44:42\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbin_user` (`username`, `password`, `nombres`, `apellidos`, `authentication`, `created_at`, `updated_at`) VALUES (\'11223344\', \'$2y$10$WP/FD07F7hcXCXE3IrtWVeggqI0vKn0fHjeKdU6MHdM.cQuKqrorC\', \'poto\', \'peres\', \'manual\', \'2024-04-11 01:44:42\', \'2024-04-11 01:44:42\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2302): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbin_user` (`username`, `password`, `nombres`, `apellidos`, `authentication`, `created_at`, `updated_at`) VALUES (:username:, :password:, :nombres:, :apellidos:, :authentication:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(326): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(802): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(744): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\UserController.php(64): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\UserController->registerUser()
+ 9 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+10 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-11 01:44:42 --> [Caused by] mysqli_sql_exception: Duplicate entry '11223344' for key 'username'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 306.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tbin_user` (`username`, `password`, `nombres`, `apellidos`, `authentication`, `created_at`, `updated_at`) VALUES (\'11223344\', \'$2y$10$WP/FD07F7hcXCXE3IrtWVeggqI0vKn0fHjeKdU6MHdM.cQuKqrorC\', \'poto\', \'peres\', \'manual\', \'2024-04-11 01:44:42\', \'2024-04-11 01:44:42\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tbin_user` (`username`, `password`, `nombres`, `apellidos`, `authentication`, `created_at`, `updated_at`) VALUES (\'11223344\', \'$2y$10$WP/FD07F7hcXCXE3IrtWVeggqI0vKn0fHjeKdU6MHdM.cQuKqrorC\', \'poto\', \'peres\', \'manual\', \'2024-04-11 01:44:42\', \'2024-04-11 01:44:42\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tbin_user` (`username`, `password`, `nombres`, `apellidos`, `authentication`, `created_at`, `updated_at`) VALUES (\'11223344\', \'$2y$10$WP/FD07F7hcXCXE3IrtWVeggqI0vKn0fHjeKdU6MHdM.cQuKqrorC\', \'poto\', \'peres\', \'manual\', \'2024-04-11 01:44:42\', \'2024-04-11 01:44:42\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2302): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tbin_user` (`username`, `password`, `nombres`, `apellidos`, `authentication`, `created_at`, `updated_at`) VALUES (:username:, :password:, :nombres:, :apellidos:, :authentication:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(326): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(802): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(744): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\UserController.php(64): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\UserController->registerUser()
+10 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+11 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-11 02:14:29 --> BadMethodCallException: Call to undefined method App\Models\UserModel::debug
+in SYSTEMPATH\Model.php on line 874.
+ 1 APPPATH\Controllers\UserController.php(40): CodeIgniter\Model->__call('debug', [])
+ 2 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\UserController->registerUser()
+ 3 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 4 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-11 02:16:30 --> CodeIgniter\Exceptions\ModelException: You cannot use "getCompiledSelect()" in "App\Models\UserModel". This is a method of the Query Builder Class.
+in SYSTEMPATH\Model.php on line 890.
+ 1 SYSTEMPATH\Model.php(890): CodeIgniter\Exceptions\ModelException::forMethodNotAvailable('App\\Models\\UserModel', 'getCompiledSelect()')
+ 2 SYSTEMPATH\Model.php(870): CodeIgniter\Model->checkBuilderMethod('getCompiledSelect')
+ 3 APPPATH\Controllers\UserController.php(40): CodeIgniter\Model->__call('getCompiledSelect', [])
+ 4 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\UserController->registerUser()
+ 5 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UserController))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

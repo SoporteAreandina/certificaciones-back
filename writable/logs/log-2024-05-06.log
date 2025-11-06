@@ -1,0 +1,43 @@
+ERROR - 2024-05-06 13:16:35 --> Error connecting to the database: mysqli_sql_exception: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+ in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:185
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php(185): mysqli->real_connect('192.168.10.142', 'root', 'And1n42018', 'db_desarrollo_c...', 3306, '', 0)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\ResultadosAprendizajeController.php(119): CodeIgniter\Database\BaseConnection->query('SELECT r.tipo, ...')
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\ResultadosAprendizajeController->getByProgramJoin('24')
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ResultadosAprendizajeController))
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#8 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+ in C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp_php74\htdocs\desarrollo-curricular\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp_php74\htdocs\desarrollo-curricular\app\Controllers\ResultadosAprendizajeController.php(119): CodeIgniter\Database\BaseConnection->query('SELECT r.tipo, ...')
+#3 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(941): App\Controllers\ResultadosAprendizajeController->getByProgramJoin('24')
+#4 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ResultadosAprendizajeController))
+#5 C:\xampp_php74\htdocs\desarrollo-curricular\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp_php74\htdocs\desarrollo-curricular\index.php(79): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-05-06 13:16:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Controllers\ResultadosAprendizajeController.php(119): CodeIgniter\Database\BaseConnection->query('SELECT r.tipo, r.area_formacion, r.id AS id_resul, r.codigo AS codigo_r, r.resultado_aprendizaje, 
+            u.id AS id_uni, u.codigo AS codigo_u, u.unidad_competencia, e.id AS id_elem, e.codigo AS codigo_e, e.elemento_competencia, c.id AS id_cri, c.codigo AS codigo_c, c.criterio, 
+            es.id AS id_esp, es.espacio_formativo, r.deleted_at
+        FROM tbin_mr_resultados_aprendizaje r
+        LEFT JOIN tbin_mr_unidades_competencia u ON r.id = u.id_resultado
+        LEFT JOIN tbin_mr_elementos_competencia e ON u.id = e.id_unidad
+        LEFT JOIN tbin_mr_criterios_realizacion c ON e.id = c.id_competencia
+        LEFT JOIN tbin_mr_espacios_formativos es ON u.id = es.id_unidad
+        WHERE r.id_programa = 24
+        ORDER BY FIELD(r.area_formacion, "Posgrado Específico", "Posgrado Común", "Profesional Específica", "Profesional Común", "Investigación", "Libre Elección"), u.codigo, e.codigo, c.codigo ')
+ 3 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ResultadosAprendizajeController->getByProgramJoin('24')
+ 4 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ResultadosAprendizajeController))
+ 5 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

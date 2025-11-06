@@ -1,0 +1,28 @@
+CRITICAL - 2025-09-09 15:47:19 --> ErrorException: Undefined property: stdClass::$loginurl
+in APPPATH/Controllers/EnrollmentController.php on line 104.
+ 1 APPPATH/Controllers/EnrollmentController.php(104): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(941): App\Controllers\EnrollmentController->create()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-09 15:47:21 --> ErrorException: Undefined property: stdClass::$loginurl
+in APPPATH/Controllers/EnrollmentController.php on line 52.
+ 1 APPPATH/Controllers/EnrollmentController.php(52): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(941): App\Controllers\EnrollmentController->create()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-09 15:47:30 --> ErrorException: Undefined property: stdClass::$loginurl
+in APPPATH/Controllers/EnrollmentController.php on line 104.
+ 1 APPPATH/Controllers/EnrollmentController.php(104): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(941): App\Controllers\EnrollmentController->create()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-09 15:47:55 --> ErrorException: Undefined property: stdClass::$loginurl
+in APPPATH/Controllers/EnrollmentController.php on line 52.
+ 1 APPPATH/Controllers/EnrollmentController.php(52): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(941): App\Controllers\EnrollmentController->create()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()

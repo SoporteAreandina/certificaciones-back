@@ -1,0 +1,53 @@
+CRITICAL - 2024-04-25 03:44:29 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Result::num_rows()
+in APPPATH\Controllers\ProgramasController.php on line 147.
+ 1 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->getStatusEtapa('24', '5')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-25 03:44:37 --> ErrorException: Undefined property: CodeIgniter\Database\MySQLi\Result::$num_rows
+in APPPATH\Controllers\ProgramasController.php on line 147.
+ 1 APPPATH\Controllers\ProgramasController.php(147): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined property: CodeIgniter\\Database\\MySQLi\\Result::$num_rows', 'C:\\xampp_php74\\htdocs\\desarrollo-curricular\\app\\Controllers\\ProgramasController.php', 147, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->getStatusEtapa('24', '5')
+ 3 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 4 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-25 03:46:07 --> BadMethodCallException: Call to undefined method App\Models\AprobadosModel::num_rows
+in SYSTEMPATH\Model.php on line 874.
+ 1 APPPATH\Controllers\ProgramasController.php(146): CodeIgniter\Model->__call('num_rows', [])
+ 2 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->getStatusEtapa('24', '5')
+ 3 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 4 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-25 03:46:37 --> BadMethodCallException: Call to undefined method App\Models\AprobadosModel::num_rows
+in SYSTEMPATH\Model.php on line 874.
+ 1 APPPATH\Controllers\ProgramasController.php(147): CodeIgniter\Model->__call('num_rows', [])
+ 2 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->getStatusEtapa('24', '5')
+ 3 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 4 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-25 03:47:50 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Result::num_rows()
+in APPPATH\Controllers\ProgramasController.php on line 147.
+ 1 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->getStatusEtapa('24', '5')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-25 03:48:55 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Result::countAllResults()
+in APPPATH\Controllers\ProgramasController.php on line 147.
+ 1 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->getStatusEtapa('24', '5')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-25 03:49:46 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Result::count_all_results()
+in APPPATH\Controllers\ProgramasController.php on line 147.
+ 1 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->getStatusEtapa('24', '5')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-04-25 03:51:19 --> ErrorException: count(): Parameter must be an array or an object that implements Countable
+in APPPATH\Controllers\ProgramasController.php on line 147.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'C:\\xampp_php74\\htdocs\\desarrollo-curricular\\app\\Controllers\\ProgramasController.php', 147, [...])
+ 2 APPPATH\Controllers\ProgramasController.php(147): count(Object(CodeIgniter\Database\MySQLi\Result))
+ 3 SYSTEMPATH\CodeIgniter.php(941): App\Controllers\ProgramasController->getStatusEtapa('24', '5')
+ 4 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProgramasController))
+ 5 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
